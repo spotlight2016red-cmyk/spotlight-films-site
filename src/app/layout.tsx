@@ -13,8 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "SPOTLIGHT FILMS",
-  description: "Story & Culture Studio. 物語に光を、人に可能性を。",
+  robots: { index: false, follow: false },
+  title: "SPOTLIGHT Harmony｜徳島県勝浦町",
+  description: "映像制作、広報伴走、Web・アプリ開発、地域文化の継承に取り組むSPOTLIGHT Harmony。",
 };
 
 export default function RootLayout({
